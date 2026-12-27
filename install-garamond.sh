@@ -5,10 +5,13 @@ ca-certificates \
 curl \
 unzip
 
-curl -LO https://bitbucket.org/georgd/eb-garamond/downloads/EBGaramond-0.016.zip; \
-unzip EBGaramond-0.016.zip; \
+mkdir garamond; \
+cd garamond; \
+curl -LO https://github.com/georgd/EB-Garamond/releases/download/nightly/EBGaramond.zip; \
+unzip EBGaramond.zip; \
 mkdir -p $HOME/.fonts; \
-cp EBGaramond-0.016/otf/*.otf $HOME/.fonts/; \
-rm -r EBGaramond-0.016.zip EBGaramond-0.016
+cp *.otf $HOME/.fonts/; \
+cd ..; \
+rm -r garamond
 
 apt -qq purge -y curl unzip ca-certificates && apt -qq autoremove -y --purge && apt -qq clean
