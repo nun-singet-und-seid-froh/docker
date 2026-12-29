@@ -1,4 +1,5 @@
 #!/bin/sh
+set -euo pipefail
 
 apt --no-install-recommends -qq -y install \
 ca-certificates \
