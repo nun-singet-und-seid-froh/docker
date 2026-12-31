@@ -6,7 +6,8 @@ DEBIAN_FRONTEND="noninteractive" apt --no-install-recommends -qq -y install \
 zip \
 poppler-utils \
 make \
-git
+git \
+git-lfs
 
 # Bind-mounted edition checkouts are often owned by another user.
 git config --system --add safe.directory '*'
